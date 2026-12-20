@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#1e1e1e" />
+    <meta
+      name="description"
+      content="Money Trails - Your personal investment companion. Track EPF, PPF, FD, Mutual Funds, and all Indian investments in one place."
+    />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <title>Money Trails - Personal Investment Tracker</title>
+    <!-- The page's colour before the app starts (the theme's background; saved choice first), so opening never flashes white. -->
+    <style>html{background:#f7f5f0}html.dark{background:#0f0f0e}</style>
+    <script>
+      try {
+        var m = localStorage.getItem("mt.theme");
+        if (m === "dark" || (m !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) document.documentElement.className = "dark";
+      } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-Dj20kzC2.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D87PtPYJ.css">
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

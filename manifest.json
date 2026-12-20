@@ -1,0 +1,33 @@
+{
+  "short_name": "Money Trails",
+  "name": "Money Trails - Personal Investment Tracker",
+  "description": "Your personal investment companion. Track EPF, PPF, FD, Mutual Funds, and all Indian investments in one place.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1e1e1e",
+  "background_color": "#1e1e1e",
+  "orientation": "portrait-primary"
+}
